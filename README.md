@@ -55,7 +55,7 @@ I'm into software and computer engineering. I write HTML, CSS, JavaScript and Py
 - 🔭 Building personal web + systems projects and iterating on them
 - 🛠️ Deep in low-level protocol work (BLE reverse engineering)
 - 📚 Learning more Python
-- 🤝 Open to collabs and good ideas
+- 🤝 Open to collabs and good ideas.
 
 <br/>
 
