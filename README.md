@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3f3f46,100:18181b&height=170&section=header&text=Belal&fontSize=56&fontColor=ffffff&fontAlignY=40" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3f3f46,100:18181b&height=180&section=header&text=Belal%20ElKhayat&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Software%20%2F%20Computer%20Engineer&descAlignY=55&descSize=16&descColor=A1A1AA" width="100%" alt="header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1600&color=A1A1AA&center=true&vCenter=true&width=600&lines=Aspiring+software+%2F+computer+engineer;HTML+%C2%B7+CSS+%C2%B7+JavaScript+%C2%B7+Python;Reverse-engineering+things+for+fun;Building+weird%2C+useful+tools" alt="typing intro" />
+
+<br/>
+
+![Profile views](https://komarev.com/ghpvc/?username=Belal-ElKhayat&style=flat-square&color=27272A&label=PROFILE+VIEWS)
 
 </div>
 
@@ -16,8 +20,27 @@ I'm into software and computer engineering. I write HTML, CSS, JavaScript and Py
 
 <div align="center">
 
+```text
+$ sniff --device unknown_ble_tag
+> scanning GATT services...
+> found 0x1801, 0x180a, 0xfee0
+> dumping characteristic 0xfee1...
+> decoding payload... done.
+> belal@desk:~$ _
+```
+
+</div>
+
+<br/>
+
+<div align="center">
+
 <img src="https://github-readme-stats.vercel.app/api?username=Belal-ElKhayat&show_icons=true&theme=github_dark&hide_border=true&bg_color=18181b&title_color=f4f4f5&icon_color=a1a1aa&text_color=d4d4d8" height="165" alt="github stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=dark&hide_border=true&background=18181b&ring=a1a1aa&fire=71717a&currStreakLabel=f4f4f5" height="165" alt="streak stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Belal-ElKhayat&theme=dark&hide_border=true&background=18181b&ring=a1a1aa&fire=71717a&currStreakLabel=f4f4f5" height="165" alt="streak stats" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Belal-ElKhayat&theme=react-dark&bg_color=18181b&color=a1a1aa&line=71717a&point=f4f4f5&hide_border=true&area=true" width="100%" alt="activity graph" />
 
 </div>
 
@@ -39,7 +62,7 @@ I'm into software and computer engineering. I write HTML, CSS, JavaScript and Py
 
 ![Rust](https://img.shields.io/badge/Rust-27272A?style=for-the-badge&logo=rust&logoColor=ffffff)
 ![Node.js](https://img.shields.io/badge/Node.js-27272A?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-## More ![Python](https://img.shields.io/badge/Python-27272A?style=for-the-badge&logo=python&logoColor=3776AB)
+
 **Platforms & Workflow**
 
 ![Git](https://img.shields.io/badge/Git-27272A?style=for-the-badge&logo=git&logoColor=F05032)
@@ -49,13 +72,22 @@ I'm into software and computer engineering. I write HTML, CSS, JavaScript and Py
 
 </details>
 
+<br/>
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Belal-ElKhayat&theme=darkhub&no-frame=true&margin-w=8&column=4&title=Repositories,Stars,Commits,Followers" alt="trophies" />
+
+</div>
+
+<br/>
 
 ### 🌱 Right now
 
 - 🔭 Building personal web + systems projects and iterating on them
 - 🛠️ Deep in low-level protocol work (BLE reverse engineering)
-- 📚 Learning more Python.
-- 🤝 Open to collabs and good ideas.
+- 📚 Learning more Python
+- 🤝 Open to collabs and good ideas
 
 <br/>
 
